@@ -72,3 +72,8 @@ def ual_db() -> Iterator[BinaryIO]:
 @pytest.fixture
 def windows_search_db() -> Iterator[BinaryIO]:
     yield from open_file_gz("_data/Windows.edb.gz")
+
+
+@pytest.fixture
+def certlog_db() -> Iterator[BinaryIO]:
+    yield from open_file_gz("_data/CertLog.edb.gz")
